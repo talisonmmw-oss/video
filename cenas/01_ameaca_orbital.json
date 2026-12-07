@@ -1,1 +1,159 @@
-"{\"meta\":{\"dur\":10,\"fps\":24},\"env\":{\"preset\":\"noite\",\"fog\":{\"density\":0.002,\"height\":0,\"color\":\"#17243d\"},\"shadow\":{\"radius\":45}},\"camera\":{\"keys\":[{\"t\":0,\"pos\":[0,4,24],\"target\":[0,0,0],\"fov\":34,\"fstop\":2.8,\"focus\":13},{\"t\":5,\"pos\":[-2,2,17],\"target\":[0,0,0],\"fov\":32,\"fstop\":2.4,\"focus\":10},{\"t\":10,\"pos\":[-5,1,10],\"target\":[0,0,0],\"fov\":30,\"fstop\":2,\"focus\":7}],\"spline\":true,\"handheld\":{\"amp\":0.002,\"rot\":0.08}},\"objects\":[{\"id\":\"terra\",\"mesh\":{\"type\":\"sphere\",\"r\":5,\"seg\":96},\"pos\":[0,0,-5],\"material\":{\"albedo\":\"#174b79\",\"roughness\":0.85,\"pattern\":\"noise\",\"albedo2\":\"#163a25\",\"scale\":2.5,\"bump\":0.035,\"var\":0.18}},{\"id\":\"meteoro\",\"mesh\":{\"type\":\"sphere\",\"r\":1.15,\"seg\":48},\"pos\":[-5,1,5],\"keys\":[{\"t\":0,\"pos\":[-5,1,5],\"rot\":[0,0,0]},{\"t\":10,\"pos\":[-1,0,0],\"rot\":[140,230,70]}],\"material\":{\"albedo\":\"#66564b\",\"roughness\":0.95,\"pattern\":\"noise\",\"albedo2\":\"#2d2928\",\"scale\":2,\"bump\":0.09,\"var\":0.35}},{\"id\":\"fragmento1\",\"mesh\":{\"type\":\"sphere\",\"r\":0.18,\"seg\":16},\"pos\":[-6,1.8,5.8],\"material\":\"rocha\"},{\"id\":\"fragmento2\",\"mesh\":{\"type\":\"sphere\",\"r\":0.12,\"seg\":16},\"pos\":[-4.3,0.2,5.4],\"material\":\"rocha\"}],\"post\":{\"exposure\":0.9,\"bloom\":0.055,\"vignette\":0.32,\"grain\":0.012,\"godrays\":0.025,\"ao\":{\"radius\":1.2,\"strength\":0.7}}}"
+{
+  "meta": {
+    "dur": 10,
+    "fps": 24
+  },
+  "env": {
+    "preset": "noite",
+    "fog": {
+      "density": 0.002,
+      "height": 0,
+      "color": "#17243d"
+    },
+    "shadow": {
+      "radius": 45
+    }
+  },
+  "camera": {
+    "keys": [
+      {
+        "t": 0,
+        "pos": [
+          0,
+          4,
+          24
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 34,
+        "fstop": 2.8,
+        "focus": 13
+      },
+      {
+        "t": 5,
+        "pos": [
+          -2,
+          2,
+          17
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 32,
+        "fstop": 2.4,
+        "focus": 10
+      },
+      {
+        "t": 10,
+        "pos": [
+          -5,
+          1,
+          10
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 30,
+        "fstop": 2,
+        "focus": 7
+      }
+    ],
+    "spline": true,
+    "handheld": {
+      "amp": 0.002,
+      "rot": 0.08
+    }
+  },
+  "objects": [
+    {
+      "id": "terra",
+      "mesh": {
+        "type": "sphere",
+        "r": 5,
+        "seg": 96
+      },
+      "pos": [
+        0,
+        0,
+        -5
+      ],
+      "material": {
+        "albedo": "#174b79",
+        "roughness": 0.85,
+        "pattern": "noise",
+        "albedo2": "#163a25",
+        "scale": 2.5,
+        "bump": 0.035,
+        "var": 0.18
+      }
+    },
+    {
+      "id": "meteoro",
+      "mesh": {
+        "type": "sphere",
+        "r": 1.15,
+        "seg": 48
+      },
+      "pos": [
+        -5,
+        1,
+        5
+      ],
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -5,
+            1,
+            5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 10,
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "rot": [
+            140,
+            230,
+            70
+          ]
+        }
+      ],
+      "material": {
+        "albedo": "#66564b",
+        "roughness": 0.95,
+        "pattern": "noise",
+        "albedo2": "#2d2928",
+        "scale": 2,
+        "bump": 0.09,
+        "var": 0.35
+      }
+    }
+  ],
+  "post": {
+    "exposure": 0.9,
+    "bloom": 0.055,
+    "vignette": 0.32,
+    "grain": 0.012,
+    "godrays": 0.025,
+    "ao": {
+      "radius": 1.2,
+      "strength": 0.7
+    }
+  }
+}

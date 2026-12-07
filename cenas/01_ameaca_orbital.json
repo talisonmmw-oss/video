@@ -71,6 +71,28 @@
       "rot": 0.08
     }
   },
+  "lights": [
+    {
+      "type": "point",
+      "pos": [
+        -4,
+        5,
+        8
+      ],
+      "color": "#ffd4a1",
+      "intensity": 32
+    },
+    {
+      "type": "point",
+      "pos": [
+        5,
+        -2,
+        4
+      ],
+      "color": "#648dff",
+      "intensity": 18
+    }
+  ],
   "objects": [
     {
       "id": "terra",
@@ -143,6 +165,34 @@
         "bump": 0.09,
         "var": 0.35
       }
+    },
+    {
+      "id": "fragmento1",
+      "mesh": {
+        "type": "sphere",
+        "r": 0.18,
+        "seg": 16
+      },
+      "pos": [
+        -6,
+        1.8,
+        5.8
+      ],
+      "material": "rocha"
+    },
+    {
+      "id": "fragmento2",
+      "mesh": {
+        "type": "sphere",
+        "r": 0.12,
+        "seg": 16
+      },
+      "pos": [
+        -4.3,
+        0.2,
+        5.4
+      ],
+      "material": "rocha"
     }
   ],
   "post": {

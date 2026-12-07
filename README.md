@@ -1,21 +1,17 @@
-# Realista 3D — teste em nuvem (gratuito)
+# Realista 3D — teste em nuvem
 
-Este repositório prepara um serviço de teste no Render usando exclusivamente o plano **Free**.
+Este repositório prepara **um único serviço web no plano Free do Render** para testar o motor Realista 3D em OpenGL/EGL por software.
 
-## O que faz
-- Instala Python, FFmpeg, ModernGL, glcontext e Mesa EGL/llvmpipe no container.
-- Exibe uma página para enviar o ZIP original da skill.
-- Tenta renderizar um frame de teste da primeira cena em 320×568.
-- Devolve o PNG se o contexto EGL e o motor funcionarem.
+## Como testar
+1. Abra o endereço público do serviço.
+2. Envie o arquivo ZIP original `realista-3d-codigo-plugin.zip`.
+3. Clique em **Testar renderização**.
+4. Se o EGL/Mesa funcionar, o servidor devolve um PNG do primeiro frame da cena orbital.
 
-## Implantação
-1. Abra o Blueprint do Render ligado a este repositório.
-2. Confira que o serviço está no plano **Free** (US$ 0).
-3. Não selecione upgrade, disco persistente, worker, cron ou outro recurso pago.
-4. Aplique somente se o custo mostrado for US$ 0.
+## Custo e recursos
+A configuração do serviço seleciona explicitamente o plano **Free**. Não há banco de dados, disco persistente, worker, cron ou outro serviço adicional neste projeto. Não selecione upgrades nem recursos pagos no painel. Se o Render não oferecer o plano Free para esta conta/região, pare sem confirmar qualquer opção paga.
 
-## Limitações do plano gratuito
-O serviço pode hibernar após 15 minutos sem tráfego, tem 512 MB de RAM, pode reiniciar e perde arquivos temporários. O plano gratuito não inclui workers, tarefas one-off ou disco persistente. Por isso, este repositório testa apenas um frame curto; renderizações longas podem exceder a CPU/RAM disponíveis.
+O plano gratuito tem limites de CPU, memória e disponibilidade. O serviço pode hibernar, reiniciar ou não ter recursos suficientes para renderizar. Este teste gera somente uma imagem pequena; não é a renderização do vídeo completo.
 
 ## Segurança
-O endpoint só aceita ZIP de até 25 MB e verifica caminhos de extração. Não envie projetos ou arquivos privados.
+O endpoint aceita ZIP de até 25 MB e verifica caminhos de extração. Envie apenas o ZIP original da skill, sem arquivos privados.
